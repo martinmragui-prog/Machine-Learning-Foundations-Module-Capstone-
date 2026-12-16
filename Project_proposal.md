@@ -83,7 +83,6 @@ The project will follow these stages:
 - Pandas and NumPy
 - Matplotlib and Seaborn
 - Scikit-learn
-- Tableau / Power BI
 - GitHub
 
 ## 8. Model Evaluation
