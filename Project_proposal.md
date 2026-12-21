@@ -1,118 +1,277 @@
 # MACHINE LEARNING PROJECT PROPOSAL
 
-## Customer Behaviour Analysis and Sales Forecasting Using Machine Learning
+## Used Car Price Prediction Using Supervised Regression Machine Learning Algorithms
 
-**Student:** Martin Ragui  
-**Course:** Machine Learning Foundations  
-**Institution:** Zindua School  
-**Project Area:** Marketing, Sales and E-commerce  
-**Dataset:** UCI Online Retail II  
-**Academic Year:** 2026
+**Student:** Martin Ragui
+**Course:** Machine Learning Foundations
+**Institution:** Zindua School
+**Project Area:** Machine Learning, Predictive Analytics and Automotive Industry
+**Project Type:** Supervised Machine Learning – Regression
+**Dataset:** Craigslist Cars and Trucks Data
+**Dataset Source:** Kaggle
+**Year:** 2026
 
 ---
 
-## 1. Project Overview
+## 1. Introduction
 
-This project proposes the development of machine learning models to analyse customer purchasing behaviour, identify customer segments, predict repeat purchases, estimate future customer spending and forecast sales revenue using historical retail transaction data.
+The used car market is an important part of the automotive industry, providing buyers and sellers with opportunities to trade previously owned vehicles. However, determining the appropriate selling price of a used vehicle can be challenging because vehicle prices depend on several factors, including manufacturing year, mileage, manufacturer, vehicle condition, fuel type, transmission and engine specifications.
 
-The project will apply supervised and unsupervised machine learning techniques to generate predictive insights that can support customer retention, marketing decisions and business planning.
+Traditional methods of estimating vehicle prices may rely on personal experience, market comparisons and manual assessments. These approaches may result in inconsistent price estimations.
+
+Machine learning provides an opportunity to analyse historical vehicle listing data and identify relationships between vehicle characteristics and their advertised prices.
+
+This project will apply supervised machine learning regression techniques to develop models capable of predicting used-car prices using the Craigslist Cars and Trucks Dataset. Multiple regression algorithms will be trained, evaluated and compared to identify the model that produces the most accurate predictions.
 
 ## 2. Problem Statement
 
-Retail businesses face challenges in identifying valuable customers, understanding purchasing behaviour and predicting future sales.
+Determining the appropriate selling price of a used vehicle is a challenge for both buyers and sellers. Vehicle prices are influenced by multiple factors, including manufacturing year, mileage, manufacturer, vehicle condition, fuel type and transmission.
 
-This project seeks to address these challenges by applying machine learning techniques to historical retail transactions to identify purchasing patterns and develop predictive models for customer behaviour and sales performance.
+Without a systematic approach to analysing these factors, sellers may advertise vehicles at unrealistic prices, while buyers may struggle to determine whether advertised prices are reasonable.
+
+This project seeks to address this problem by developing machine learning regression models that use historical vehicle listing information to predict used-car advertised prices. The project will investigate the relationship between vehicle characteristics and prices and compare different regression algorithms to identify an effective predictive model.
 
 ## 3. Project Objectives
 
-### General Objective
+### 3.1 Main Objective
 
-To develop and evaluate machine learning models that analyse customer purchasing behaviour, predict repeat purchases and forecast future sales revenue.
+To develop and evaluate supervised machine learning regression models for predicting used-car advertised prices using vehicle characteristics from the Craigslist Cars and Trucks Dataset.
 
-### Specific Objectives
+### 3.2 Specific Objectives
 
-1. Clean and preprocess historical retail transaction data.
-2. Conduct exploratory data analysis.
-3. Engineer relevant customer and sales features.
-4. Apply clustering techniques to identify customer segments.
-5. Develop classification models to predict repeat purchases.
-6. Develop regression models to estimate future customer spending.
-7. Develop models to forecast future sales revenue.
-8. Evaluate and compare machine learning algorithms.
-9. Provide data-driven business recommendations.
+1. To obtain and understand the Craigslist Cars and Trucks Dataset.
+2. To perform data cleaning and preprocessing to improve data quality.
+3. To conduct exploratory data analysis to identify patterns and relationships between vehicle characteristics and advertised prices.
+4. To identify relevant independent variables that contribute to used-car price prediction.
+5. To implement different supervised regression algorithms for predicting vehicle prices.
+6. To optimise model performance using cross-validation and hyperparameter tuning.
+7. To evaluate and compare the regression models using appropriate evaluation metrics.
+8. To identify the most suitable regression model for predicting used-car advertised prices.
 
-## 4. Dataset
+## 4. Research Questions
 
-**Source:** UCI Machine Learning Repository
+The project will address the following research questions:
 
-**Dataset:** Online Retail II
+1. Which vehicle characteristics have the greatest influence on used-car advertised prices?
+2. What relationships exist between vehicle characteristics and advertised prices?
+3. How accurately can supervised regression algorithms predict used-car prices?
+4. Which regression algorithm provides the best predictive performance?
+5. How does regularisation affect the performance of regression models?
 
-https://archive.ics.uci.edu/dataset/502/online+retail+ii
+## 5. Dataset Description and Source
 
-The dataset contains historical retail transactions, including invoice numbers, products, quantities, transaction dates, unit prices, customer identifiers and countries.
+The project will use the publicly available Craigslist Cars and Trucks Dataset, originally compiled by Austin Reese and hosted on Kaggle.
 
-## 5. Proposed Methodology
+**Dataset details:**
 
-The project will follow these stages:
+- **Dataset name:** Craigslist Cars and Trucks Data
+- **Dataset creator:** Austin Reese
+- **Source platform:** Kaggle
+- **Dataset website:** [https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data)
+- **Dataset file:** `vehicles.csv`
+- **File format:** CSV
+- **Data type:** Structured vehicle listing data
 
-1. Data collection and understanding.
-2. Data cleaning and preprocessing.
-3. Exploratory data analysis.
-4. Feature engineering.
-5. Customer segmentation.
-6. Classification modelling.
-7. Regression modelling.
-8. Sales forecasting.
-9. Model evaluation and optimisation.
-10. Business recommendations.
+The commonly distributed version contains approximately 426,880 records and 26 columns. The actual number of records and variables will be verified after downloading and inspecting the dataset.
 
-## 6. Proposed Machine Learning Algorithms
+The dataset contains vehicle advertisement information collected from Craigslist across different locations in the United States. It includes vehicle characteristics, technical specifications and advertised prices.
 
-| Task | Proposed algorithms |
-|---|---|
-| Customer segmentation | K-Means, Hierarchical Clustering |
-| Dimensionality reduction | PCA |
-| Classification | Logistic Regression, KNN, SVM, Decision Trees, Random Forest |
-| Regression | Linear, Polynomial, Ridge, Lasso, Random Forest |
-| Sales forecasting | Time-based forecasting models |
+### 5.1 Dependent Variable
 
-## 7. Tools and Technologies
+The dependent variable will be:
 
-- Python
-- Jupyter Notebook
-- Pandas and NumPy
-- Matplotlib and Seaborn
-- Scikit-learn
-- GitHub
+- **Price (`price`):** The advertised selling price of a used vehicle, measured in US dollars.
 
-## 8. Model Evaluation
+### 5.2 Independent Variables
 
-Classification models will be evaluated using accuracy, precision, recall, F1-score and ROC-AUC.
+The project will investigate the following potential independent variables:
 
-Regression models will be evaluated using MAE, MSE, RMSE and R-squared.
+| Variable     | Description                       |
+| ------------ | --------------------------------- |
+| Year         | Vehicle manufacturing year        |
+| Odometer     | Distance travelled by the vehicle |
+| Manufacturer | Vehicle manufacturer or brand     |
+| Fuel         | Vehicle fuel type                 |
+| Transmission | Transmission category             |
+| Condition    | General vehicle condition         |
+| Cylinders    | Engine cylinder information       |
+| Drive        | Vehicle drivetrain                |
+| Type         | Vehicle body type                 |
+| Size         | Vehicle size category             |
+| Paint Color  | Vehicle exterior colour           |
+| State        | Location of the vehicle listing   |
 
-Chronological validation will be applied to future-purchase and sales forecasting tasks to minimise data leakage.
+The final independent variables will be selected based on data quality, relevance and exploratory analysis.
+
+### 5.3 Dataset Limitations
+
+The dataset represents used car advertisements from the United States. Therefore, the predicted prices will reflect the characteristics of the dataset's market rather than the Kenyan used car market.
+
+Additionally, advertised prices may differ from the final transaction prices agreed upon by buyers and sellers.
+
+## 6. Project Methodology
+
+The project will follow a structured machine learning workflow.
+
+### 6.1 Data Collection
+
+The Craigslist Cars and Trucks Dataset will be downloaded from Kaggle in CSV format and imported into Python using Pandas.
+
+### 6.2 Data Understanding
+
+Initial data inspection will involve:
+
+- Examining dataset dimensions.
+- Identifying column names and data types.
+- Reviewing statistical summaries.
+- Identifying missing values.
+- Checking duplicate records.
+- Investigating unusual values.
+
+### 6.3 Data Cleaning and Preprocessing
+
+The dataset will be prepared through:
+
+- Handling missing values.
+- Removing duplicate records where appropriate.
+- Investigating invalid and unrealistic prices.
+- Investigating unusual mileage values.
+- Handling inconsistent categorical values.
+- Converting variables into appropriate data types.
+- Encoding categorical variables.
+- Scaling numerical features where required.
+
+### 6.4 Exploratory Data Analysis
+
+Exploratory Data Analysis will be conducted using Pandas, Matplotlib and Seaborn.
+
+The analysis will include:
+
+- Distribution of used-car prices.
+- Relationship between manufacturing year and price.
+- Relationship between mileage and price.
+- Price differences across manufacturers.
+- Price distribution by fuel type.
+- Price differences by vehicle condition and transmission.
+- Correlation analysis of numerical variables.
+
+### 6.5 Feature Engineering and Selection
+
+Relevant features will be selected to improve model performance.
+
+Potential engineered features will include:
+
+- Vehicle age, calculated from manufacturing year.
+- Log-transformed price where appropriate.
+- Log-transformed mileage where appropriate.
+
+Feature selection will be performed using exploratory analysis and model evaluation.
+
+### 6.6 Model Development
+
+The dataset will be divided into training and testing subsets.
+
+The training data will be used to develop the regression models, while the testing data will be used to evaluate their performance on unseen observations.
+
+The following algorithms will be implemented:
+
+**1. Linear Regression**
+
+Used as the baseline model to establish the initial relationship between vehicle characteristics and advertised prices.
+
+**2. Polynomial Regression**
+
+Used to investigate nonlinear relationships between selected numerical vehicle characteristics and prices.
+
+**3. Ridge Regression**
+
+Uses L2 regularisation to reduce overfitting and control large model coefficients.
+
+**4. Lasso Regression**
+
+Uses L1 regularisation to reduce the influence of less useful features and perform feature selection.
+
+**5. Decision Tree Regression**
+
+Used to identify nonlinear relationships and interactions between vehicle characteristics.
+
+**6. Random Forest Regression**
+
+Combines multiple decision trees to improve prediction performance and reduce the limitations of an individual decision tree.
+
+### 6.7 Model Optimisation
+
+Cross-validation will be used to assess model consistency across different training subsets.
+
+Hyperparameter tuning will be conducted using GridSearchCV or RandomizedSearchCV to identify suitable model parameters.
+
+Regularisation parameters for Ridge and Lasso Regression will also be investigated.
+
+## 7. Model Evaluation Metrics
+
+The regression models will be evaluated using the following metrics:
+
+### 7.1 Mean Absolute Error (MAE)
+
+Measures the average absolute difference between actual and predicted vehicle prices.
+
+### 7.2 Mean Squared Error (MSE)
+
+Measures the average squared difference between actual and predicted vehicle prices.
+
+### 7.3 Root Mean Squared Error (RMSE)
+
+Measures prediction error while giving greater weight to larger errors.
+
+### 7.4 R-squared (R²)
+
+Measures the proportion of variation in vehicle prices explained by the regression model.
+
+The evaluation metrics will be used to compare model performance and identify the most suitable algorithm.
+
+## 8. Tools and Technologies
+
+The project will use the following tools:
+
+| Tool                            | Purpose                         |
+| ------------------------------- | ------------------------------- |
+| Python                          | Programming language            |
+| Jupyter Notebook / Google Colab | Development environment         |
+| Pandas                          | Data manipulation               |
+| NumPy                           | Numerical computation           |
+| Matplotlib                      | Data visualisation              |
+| Seaborn                         | Statistical visualisation       |
+| Scikit-learn                    | Machine learning and evaluation |
 
 ## 9. Expected Outcomes
 
-- Cleaned and documented dataset.
-- Exploratory data analysis.
-- Customer segmentation results.
-- Repeat-purchase prediction model.
-- Customer spending prediction model.
-- Sales forecasting model.
-- Model comparison and evaluation.
-- Marketing and sales recommendations.
-- Final analytical dashboard.
+The project is expected to produce:
 
-## 10. Project Status
+1. A cleaned and prepared used-car dataset.
+2. An exploratory analysis of factors associated with used-car advertised prices.
+3. A set of selected predictive features.
+4. Six trained regression models.
+5. A comparison of regression model performance.
+6. An optimised regression model with evaluated predictive performance.
+7. A Python notebook documenting the complete machine learning process.
+8. Conclusions and recommendations based on the findings.
 
-**Current stage:** Project proposal and planning.
+## 10. Project Scope
 
-The repository will be updated throughout the project as data preparation, modelling, evaluation and documentation are completed.
+The project will focus exclusively on supervised machine learning regression techniques.
 
----
+It will investigate the prediction of used-car advertised prices based on vehicle characteristics.
 
-**Submitted to:** Zindua School  
-**Course:** Machine Learning Foundations  
-**Student:** Martin Ragui
+The project will not cover classification, clustering, image recognition or deep learning.
+
+The models will be developed and evaluated using historical Craigslist vehicle listing data. The project will not claim to predict actual transaction prices or represent the entire global used-car market.
+
+## 11. Conclusion
+
+This project will demonstrate how supervised machine learning regression algorithms can be applied to a real world vehicle pricing problem.
+
+Through data preprocessing, exploratory analysis, feature engineering, model development and evaluation, the project will investigate the factors associated with used car advertised prices and compare the predictive performance of different regression algorithms.
+
+The findings are expected to provide an understanding of how regression techniques can support data-driven vehicle price estimation and identify an effective model for predicting used-car advertised prices.
+
+##
