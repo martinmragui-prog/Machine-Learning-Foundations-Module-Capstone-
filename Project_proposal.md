@@ -6,7 +6,7 @@
 **Course:** Machine Learning Foundations
 **Institution:** Zindua School
 **Project Area:** Machine Learning, Predictive Analytics and Automotive Industry
-**Project Type:** Supervised Machine Learning – Regression
+**Project Type:** Supervised Machine Learning–Regression
 **Dataset:** Craigslist Cars and Trucks Data
 **Dataset Source:** Kaggle
 **Year:** 2026
@@ -29,7 +29,7 @@ Determining the appropriate selling price of a used vehicle is a challenge for b
 
 Without a systematic approach to analysing these factors, sellers may advertise vehicles at unrealistic prices, while buyers may struggle to determine whether advertised prices are reasonable.
 
-This project seeks to address this problem by developing machine learning regression models that use historical vehicle listing information to predict used-car advertised prices. The project will investigate the relationship between vehicle characteristics and prices and compare different regression algorithms to identify an effective predictive model.
+This project seeks to address this problem by developing machine learning regression models that use historical vehicle listing information to predict used car advertised prices. The project will investigate the relationship between vehicle characteristics and prices and compare different regression algorithms to identify an effective predictive model.
 
 ## 3. Project Objectives
 
@@ -272,6 +272,6 @@ This project will demonstrate how supervised machine learning regression algorit
 
 Through data preprocessing, exploratory analysis, feature engineering, model development and evaluation, the project will investigate the factors associated with used car advertised prices and compare the predictive performance of different regression algorithms.
 
-The findings are expected to provide an understanding of how regression techniques can support data-driven vehicle price estimation and identify an effective model for predicting used-car advertised prices.
+The findings are expected to provide an understanding of how regression techniques can support data driven vehicle price estimation and identify an effective model for predicting used car advertised prices.
 
 ##
